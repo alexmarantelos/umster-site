@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Umster · The squishiest hamster on your phone</title>
-<meta name="description" content="Umster is a cozy hamster game for iPhone and Android. Squish from any side, answer the pings, share snacks and forehead kisses, and keep Umster happy through naps, moods and thunderstorms.">
+<meta name="description" content="Umster is a free cozy hamster pet sim for iPhone, out now on the App Store. Squish from any side, answer the pings, share snacks and forehead kisses, and keep Umster happy through naps, moods and thunderstorms.">
+<meta name="apple-itunes-app" content="app-id=6839388282">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#FFF0DA">
 <link rel="icon" href="img/favicon.png">
@@ -14,13 +15,21 @@
 <link rel="canonical" href="https://umstergames.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Umster Game Studios">
-<meta property="og:title" content="Umster · The squishiest hamster on your phone">
-<meta property="og:description" content="A cozy hamster game for iPhone and Android, coming soon.">
+<meta property="og:title" content="Umster · Out now on the App Store">
+<meta property="og:description" content="A free cozy hamster pet sim for iPhone. Squish, share snacks and keep Umster happy. Download on the App Store: https://apps.apple.com/us/app/umster/id6839388282">
 <meta property="og:url" content="https://umstergames.com/">
 <meta property="og:image" content="https://umstergames.com/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Umster, a round golden hamster, beside the words Out now on the App Store.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@umstergames">
+<meta name="twitter:title" content="Umster · Out now on the App Store">
+<meta name="twitter:description" content="A free cozy hamster pet sim for iPhone. Squish, share snacks and keep Umster happy. Download on the App Store: https://apps.apple.com/us/app/umster/id6839388282">
+<meta name="twitter:image" content="https://umstergames.com/img/og.png">
+<meta name="twitter:image:alt" content="Umster, a round golden hamster, beside the words Out now on the App Store.">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"Umster Game Studios","alternateName":["Umster","umstergames.com"],"url":"https://umstergames.com/"}
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Umster Game Studios","alternateName":["Umster","Umster Games","umstergames.com"],"url":"https://umstergames.com/"},{"@type":"MobileApplication","name":"Umster","operatingSystem":"iOS 16.4 or later","applicationCategory":"GameApplication","downloadUrl":"https://apps.apple.com/us/app/umster/id6839388282","installUrl":"https://apps.apple.com/us/app/umster/id6839388282","datePublished":"2026-11-30","image":"https://umstergames.com/img/og.png","description":"A free cozy hamster pet sim for iPhone.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Ioannis Alexandros Marantelos"},"publisher":{"@type":"Organization","name":"Umster Games","url":"https://umstergames.com/"}}]}
 </script>
 <style>
 @font-face{font-family:Fredoka;src:url(fonts/Fredoka_500Medium.ttf) format("truetype");font-weight:500;font-display:swap}
@@ -32,7 +41,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:Fredoka,ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:500;line-height:1.5}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--ink);text-decoration-color:var(--coral);text-decoration-thickness:3px;text-underline-offset:3px}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--coral);outline-offset:4px;border-radius:12px}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--coral);outline-offset:4px;border-radius:12px}
 .wrap{max-width:68rem;margin:0 auto;padding:0 18px}
 .wall{background-color:var(--wall);background-image:radial-gradient(var(--dot) 3.2px,transparent 3.8px),radial-gradient(var(--dot) 3.2px,transparent 3.8px);background-size:34px 34px;background-position:0 0,17px 17px}
 
@@ -54,13 +63,26 @@ nav.site a:hover{background:var(--coral-tint)}
 h1{font-size:clamp(2.35rem,7.6vw,4.1rem);line-height:1.03;letter-spacing:-.02em;margin:.38em 0 .32em;font-weight:700}
 h1 .pop{color:var(--coral)}
 .lede{font-size:clamp(1.08rem,2.6vw,1.3rem);max-width:34rem;margin:0 0 1.2em}
-.stores{display:flex;flex-wrap:wrap;gap:12px}
-.store{display:inline-flex;flex-direction:column;justify-content:center;min-width:12.5rem;padding:9px 20px 10px;border:3px solid var(--ink);border-radius:18px;background:var(--card);color:var(--ink);text-decoration:none;box-shadow:0 5px 0 var(--ink);line-height:1.15}
-.store small{font-size:.8rem;font-weight:600;color:var(--ink-soft)}
-.store strong{font-size:1.25rem;font-weight:700}
-.store.ios{transform:rotate(-1.5deg)}
-.store.android{transform:rotate(1.5deg)}
+/* Official App Store badge: do not recolor, rotate, shadow or stretch it.
+   The gap on .stores is the clear space (at least a quarter of the badge height). */
+.stores{display:flex;flex-wrap:wrap;align-items:center;gap:18px 22px}
+a.badge-link{display:inline-block;line-height:0;text-decoration:none;border-radius:10px}
+a.badge-link img{width:162px;height:auto}
+.later{margin:0;display:inline-flex;flex-direction:column;justify-content:center;gap:1px;min-height:40px;padding:6px 14px;border:2.5px dashed var(--ink-soft);border-radius:14px;color:var(--ink-soft);font-weight:600;line-height:1.15;background:transparent}
+.later strong{color:var(--ink);font-weight:700;font-size:1.02rem}
+.later span{font-size:.85rem;font-weight:600}
 .fine{font-size:.95rem;color:var(--ink-soft);margin:1.1em 0 0}
+.signup{max-width:36rem}
+.signup-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.signup label{display:block;font-weight:700;margin:0 0 8px}
+.signup input[type="email"]{flex:1 1 14rem;min-width:0;font:inherit;font-size:1rem;font-weight:600;color:var(--ink);background:var(--card);border:3px solid var(--ink);border-radius:16px;padding:11px 14px}
+.signup input::placeholder{color:var(--ink-soft);font-weight:500}
+.signup button{flex:0 0 auto;font:inherit;font-weight:700;font-size:1.05rem;color:var(--ink);background:var(--coral);border:3px solid var(--ink);border-radius:16px;box-shadow:0 4px 0 var(--ink);padding:11px 18px;cursor:pointer}
+.signup button:hover{background:#FF9474}
+.signup button:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+.signup-note{font-size:.95rem;color:var(--ink-soft);margin:.9em 0 0}
+.social-line{margin:.2em 0 .6em}
+.legal{font-size:.8rem;max-width:38rem;margin:.8em auto 0}
 .stage{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-top:24px;z-index:1}
 .squishy{position:relative;display:block;width:min(86vw,430px);padding:0;margin:0 0 -2px;border:0;background:none;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
 .squishy img{width:100%;transform-origin:50% 100%;pointer-events:none}
@@ -138,6 +160,7 @@ footer.site p{margin:.3em 0}
         <a href="index.html" aria-current="page">Home</a>
         <a href="support.html">Support</a>
         <a href="privacy.html">Privacy</a>
+        <a href="press/">Press</a>
       </nav>
     </header>
     <main class="hero-grid">
@@ -146,10 +169,10 @@ footer.site p{margin:.3em 0}
         <h1>Meet Umster, the <span class="pop">squishiest</span> hamster on your phone.</h1>
         <p class="lede">Squish from any side, answer the pings, share snacks, flowers and forehead kisses, and keep Umster happy through naps, moods and thunderstorms. Umster lives on your phone's clock, so no two days are the same.</p>
         <div class="stores">
-          <span class="store ios"><small>Coming soon to the</small><strong>App Store</strong></span>
-          <span class="store android"><small>Coming soon to</small><strong>Google Play</strong></span>
+          <a class="badge-link" data-app-store href="https://apps.apple.com/us/app/umster/id6839388282"><img src="img/badges/download-on-the-app-store.svg" width="162" height="54" alt="Download on the App Store"></a>
+          <p class="later"><strong>Google Play</strong><span>Coming later</span></p>
         </div>
-        <p class="fine">Free to play, with optional in-app purchases. For ages 13 and up.</p>
+        <p class="fine">Free on iPhone. Requires iOS 16.4 or later. Optional in-app purchases. For ages 13 and up.</p>
       </div>
       <div class="stage">
         <p class="tap-hint" aria-hidden="true">Go on, give Umster a squish 👇</p>
@@ -220,30 +243,50 @@ footer.site p{margin:.3em 0}
       <details><summary>What happens if I miss a ping?</summary><p>Umster sulks for a couple of hours. Turn on notifications so you don't miss the next one.</p></details>
       <details><summary>Who is Umster for?</summary><p>Umster is made for teens and adults, ages 13 and up.</p></details>
       <details><summary>Is my data private?</summary><p>Yes. There are no ads, no analytics and no tracking. Read the <a href="privacy.html">privacy policy</a>.</p></details>
-      <details><summary>When can I play?</summary><p>Umster is coming soon to the App Store and Google Play. Check back here, or write to <a href="mailto:support@umstergames.com">support@umstergames.com</a>.</p></details>
+      <details><summary>Where can I play?</summary><p>Umster is out now on the App Store for iPhone. <a data-app-store href="https://apps.apple.com/us/app/umster/id6839388282">Download on the App Store</a>. Google Play is coming later. Questions go to <a href="mailto:support@umstergames.com">support@umstergames.com</a>.</p></details>
     </div>
+  </div>
+</section>
+
+<section class="block" id="news">
+  <div class="wrap">
+    <h2>Get news about Umster and our next games</h2>
+    <p class="intro">A short note when there's something new. Nothing else.</p>
+    <form class="signup" id="signup" method="post" action="" onsubmit="return false">
+      <label for="signup-email">Email</label>
+      <div class="signup-row">
+        <input id="signup-email" name="email" type="email" autocomplete="email" inputmode="email" required placeholder="you@example.com" maxlength="254" aria-describedby="signup-note">
+        <button type="submit">Sign up</button>
+      </div>
+      <input type="hidden" name="embed" value="1">
+      <p class="signup-note" id="signup-note" role="status">The list isn't hooked up yet, so this box doesn't send. Write to <a href="mailto:support@umstergames.com">support@umstergames.com</a> and we'll add you.</p>
+    </form>
+    <noscript><p class="signup-note">JavaScript is off, so this form can't reach the mailing list. Write to <a href="mailto:support@umstergames.com">support@umstergames.com</a>.</p></noscript>
   </div>
 </section>
 
 <section class="block wall cta">
   <div class="wrap">
     <img src="img/breed-peach.webp" width="360" height="344" loading="lazy" alt="">
-    <h2>Umster is almost here</h2>
-    <p class="intro" style="margin:0 auto">Coming soon to iPhone and Android.</p>
+    <h2>Umster is on the App Store</h2>
+    <p class="intro" style="margin:0 auto">Free for iPhone. Google Play is coming later.</p>
     <div class="stores">
-      <span class="store ios"><small>Coming soon to the</small><strong>App Store</strong></span>
-      <span class="store android"><small>Coming soon to</small><strong>Google Play</strong></span>
+      <a class="badge-link" data-app-store href="https://apps.apple.com/us/app/umster/id6839388282"><img src="img/badges/download-on-the-app-store.svg" width="162" height="54" alt="Download on the App Store"></a>
+      <p class="later"><strong>Google Play</strong><span>Coming later</span></p>
     </div>
   </div>
 </section>
 
 <footer class="site">
   <div class="wrap">
-    <p>Umster · <a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a> · <a href="mailto:support@umstergames.com">support@umstergames.com</a></p>
+    <p class="social-line">Find @umstergames on <a data-social="x" href="https://x.com/umstergames" target="_blank" rel="noopener noreferrer">X</a>, <a data-social="tiktok" href="https://www.tiktok.com/@umstergames" target="_blank" rel="noopener noreferrer">TikTok</a>, <a data-social="instagram" href="https://www.instagram.com/umstergames" target="_blank" rel="noopener noreferrer">Instagram</a> and <a data-social="youtube" href="https://www.youtube.com/@umstergames" target="_blank" rel="noopener noreferrer">YouTube</a>.</p>
+    <p>Umster · <a href="press/">Press</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a> · <a href="mailto:support@umstergames.com">support@umstergames.com</a></p>
     <p>© 2026 Umster Game Studios</p>
+    <p class="legal">Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
   </div>
 </footer>
-
+<script src="site-config.js"></script>
+<script src="site.js"></script>
 <script>
 // Squish the hamster: press to squish, let go for a bounce and a squeak.
 (function () {
