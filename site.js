@@ -1,13 +1,6 @@
 /* Applies site-config.js. Safe to load on every page. */
 (function () {
   var cfg = window.UMSTER_SITE || {};
-  var social = cfg.social || {};
-
-  var socialLinks = document.querySelectorAll("[data-social]");
-  for (var i = 0; i < socialLinks.length; i++) {
-    var key = socialLinks[i].getAttribute("data-social");
-    if (social[key]) socialLinks[i].setAttribute("href", social[key]);
-  }
 
   if (cfg.appStoreUrl) {
     var storeLinks = document.querySelectorAll("[data-app-store]");
