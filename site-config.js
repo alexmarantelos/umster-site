@@ -1,6 +1,6 @@
 /* Umster site settings
    --------------------
-   This is the one place to change the mailing list and the social links.
+   This is the one place to change the mailing list.
    Every page loads this file, then site.js applies it.
 
    MAILING LIST
@@ -30,10 +30,8 @@
    Another provider can use the same slot if it accepts a normal form POST
    with a field named "email". Paste its form-action URL here.
 
-   SOCIAL LINKS
-   The handles below are @umstergames. Change a URL here and the links on
-   every page follow. The same addresses are also written in the HTML so
-   they still work if this file fails to load; this file wins when it loads.
+   SOCIAL
+   social is unused. Leave it empty. The site does not render social links.
 */
 var UMSTER_SITE = {
   appStoreUrl: "https://apps.apple.com/us/app/umster/id6839388282",
@@ -46,10 +44,5 @@ var UMSTER_SITE = {
   // Change it here if you open a separate press inbox.
   pressEmail: "support@umstergames.com",
 
-  social: {
-    x: "https://x.com/umstergames",
-    tiktok: "https://www.tiktok.com/@umstergames",
-    instagram: "https://www.instagram.com/umstergames",
-    youtube: "https://www.youtube.com/@umstergames"
-  }
+  social: {}
 };
